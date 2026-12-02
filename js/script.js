@@ -4,21 +4,24 @@ const experiences = [
     title: "岩盤浴で、ととのう休日",
     description: "三つの岩盤房をめぐって、身体の芯からじんわり温まる定番プラン。",
     price: "2,400",
-    imageText: "Stone+Spa"
+    image: "https://images.pexels.com/photos/36420270/pexels-photo-36420270.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1200&fit=crop",
+    imageAlt: "木の壁と石のサウナストーブ"
   },
   {
     label: "SLOW AFTERNOON",
     title: "温泉と読書の、午後時間",
     description: "露天風呂とラウンジで、時間を気にせずゆったり過ごす午後。",
     price: "1,800",
-    imageText: "Forest+Onsen"
+    image: "https://images.pexels.com/photos/5111069/pexels-photo-5111069.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1200&fit=crop",
+    imageAlt: "湯けむりが立ちのぼる、静かな温泉の湯面"
   },
   {
     label: "A LITTLE LUXURY",
     title: "自分をいたわる、ご褒美ケア",
     description: "岩盤浴にアロマトリートメントを添えた、心まで満たされるひととき。",
     price: "5,200",
-    imageText: "Relaxing+Time"
+    image: "https://images.pexels.com/photos/9146381/pexels-photo-9146381.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1200&fit=crop",
+    imageAlt: "静かなスパで受けるフットマッサージ"
   }
 ];
 
@@ -68,8 +71,8 @@ experiences.forEach((experience) => {
   article.className = "experience-card";
 
   const image = document.createElement("img");
-  image.src = `https://placehold.jp/600x400.png?text=${experience.imageText}`;
-  image.alt = experience.title;
+  image.src = experience.image;
+  image.alt = experience.imageAlt;
   image.loading = "lazy";
 
   const imageWrap = document.createElement("div");
